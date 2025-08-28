@@ -45,4 +45,8 @@ public class SimpleCalc {
         } //end of catch
         return remainder;
     } //end of remainder
+
+    public boolean IsOddNum(int num) {
+        return num % 2 != 0;
+    } //end of is odd
 } //end of class
